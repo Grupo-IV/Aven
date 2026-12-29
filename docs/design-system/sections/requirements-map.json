@@ -1,0 +1,177 @@
+[
+  [
+    "RF01",
+    "Criar e utilizar uma conta",
+    "acesso"
+  ],
+  [
+    "RF02",
+    "Criar um projecto",
+    "config"
+  ],
+  [
+    "RF03",
+    "Gerir a equipa",
+    "contexto"
+  ],
+  [
+    "RF04",
+    "Configurar Scrum",
+    "metodos"
+  ],
+  [
+    "RF05",
+    "Atribuir responsabilidades",
+    "contexto"
+  ],
+  [
+    "RF06",
+    "Gerir o Product Backlog",
+    "trabalho"
+  ],
+  [
+    "RF07",
+    "Planear e iniciar um Sprint",
+    "sprint"
+  ],
+  [
+    "RF08",
+    "Actualizar o trabalho",
+    "quadro"
+  ],
+  [
+    "RF09",
+    "Validar e encerrar o ciclo",
+    "trabalho"
+  ],
+  [
+    "RF10",
+    "Entrar com Google ou GitHub",
+    "acesso"
+  ],
+  [
+    "RF11",
+    "Associar uma Issue",
+    "decisao"
+  ],
+  [
+    "RF12",
+    "Acompanhar alterações técnicas",
+    "decisao"
+  ],
+  [
+    "RF13",
+    "Importar e sincronizar",
+    "sync"
+  ],
+  [
+    "RF14",
+    "Organizar eventos",
+    "eventos"
+  ],
+  [
+    "RF15",
+    "Sincronizar o calendário",
+    "sync"
+  ],
+  [
+    "RF16",
+    "Consultar os espaços de trabalho",
+    "contexto"
+  ],
+  [
+    "RF17",
+    "Avaliar sugestões",
+    "decisao"
+  ],
+  [
+    "RF18",
+    "Personalizar a comunicação",
+    "perfil"
+  ],
+  [
+    "RF19",
+    "Manter avisos e histórico",
+    "sync"
+  ],
+  [
+    "RF20",
+    "Explicar o contexto",
+    "assistente"
+  ],
+  [
+    "RF21",
+    "Resumir o Sprint",
+    "assistente"
+  ],
+  [
+    "RF22",
+    "Avaliar a aplicação da metodologia",
+    "metodos"
+  ],
+  [
+    "RF23",
+    "Consultar todos os projectos",
+    "contexto"
+  ],
+  [
+    "RF24",
+    "Mover cartões no quadro",
+    "quadro"
+  ],
+  [
+    "RF25",
+    "Activar o modo foco",
+    "decisao"
+  ],
+  [
+    "RF26",
+    "Refinar e estimar itens",
+    "ritmo"
+  ],
+  [
+    "RF27",
+    "Acompanhar o trabalho restante",
+    "ritmo"
+  ],
+  [
+    "RF28",
+    "Preparar eventos do Sprint",
+    "eventos"
+  ],
+  [
+    "RF29",
+    "Rever o impacto da mudança",
+    "metodos"
+  ],
+  [
+    "RF30",
+    "Alternar entre metodologias",
+    "metodos"
+  ],
+  [
+    "RF31",
+    "Adaptar práticas da equipa",
+    "metodos"
+  ],
+  [
+    "RF32",
+    "Consultar o Incremento",
+    "trabalho"
+  ],
+  [
+    "RF33",
+    "Personalizar aparência e perfil",
+    "perfil"
+  ],
+  [
+    "RF34",
+    "Consultar ajuda, atalhos e tour",
+    "ajuda"
+  ],
+  [
+    "RF35",
+    "Conversar em painel ou página inteira",
+    "assistente"
+  ]
+]

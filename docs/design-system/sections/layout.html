@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-AO" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aven · Design System v1.0</title>
+<link rel="icon" href="app/favicon.svg">
+<!--style-->
+</head>
+<body class="aven">
+<a href="#conteudo" class="skip">Saltar para o conteúdo</a>
+<div id="shade" hidden></div>
+<aside id="nav">
+<div class="brandLine"><a href="#inicio" aria-label="Aven · Início"><img class="dayLogo" alt="Aven" src="brand/aven-logo.svg"><img class="nightLogo" alt="Aven" src="brand/aven-logo-light.svg"></a><button id="shut" aria-label="Fechar menu">[[X]]</button></div>
+<label class="find">[[Search]]<input id="filter" type="search" placeholder="Pesquisar no guia" aria-label="Pesquisar no guia"><kbd>/</kbd></label>
+<nav aria-label="Catálogo"><!--nav--></nav><p id="nothing" hidden>Sem resultados.</p>
+</aside>
+<header>
+<div class="av-row"><button id="open" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">[[Menu]]</button><strong>Design System</strong><small>v1.0</small></div>
+<div class="tools"><div role="group" aria-label="Tema" class="themes"><button data-mode="light" title="Claro" aria-label="Claro">[[Sun]]</button><button data-mode="dark" title="Escuro" aria-label="Escuro">[[Moon]]</button><button data-mode="system" title="Sistema" aria-label="Sistema">[[MonitorSmartphone]]</button></div>
+<button id="print" title="Imprimir guia" aria-label="Imprimir guia">[[FileText]]<span>Imprimir</span></button></div>
+</header>
+<main id="conteudo" tabindex="-1"><article><!--body--><footer>Aven · Design System v1.0 <span>DM Sans &nbsp; / &nbsp; Lucide &amp; Aven</span></footer></article></main>
+<dialog id="demo" aria-labelledby="demoTitle"><div class="demoBar"><b id="demoTitle"></b><button id="resize" aria-label="Alternar largura de telemóvel" aria-pressed="false" title="Alternar largura de telemóvel">[[MonitorSmartphone]]</button><button id="reload" aria-label="Repor exemplo" title="Repor exemplo">[[RotateCcw]]</button><button id="close" aria-label="Fechar exemplo" title="Fechar exemplo">[[X]]</button></div><iframe title="Exemplo interactivo do Aven" sandbox="allow-scripts allow-forms"></iframe></dialog>
+<div id="toast" role="status"></div>
+<!--scripts-->
+</body></html>
