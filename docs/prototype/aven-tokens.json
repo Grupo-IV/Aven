@@ -1,0 +1,132 @@
+{
+  "name": "Aven",
+  "version": "1.1",
+  "colors": {
+    "Acção": "#5848D9",
+    "Interacção": "#4436B9",
+    "Selecção": "#F2F2F2",
+    "Texto": "#1C2036",
+    "Secundário": "#666D84",
+    "Linha": "#E4E4E4",
+    "Fundo": "#FAFAFA",
+    "Superfície": "#FFFFFF",
+    "Progresso": "#995500",
+    "Validação": "#5740BA",
+    "Conclusão": "#147554",
+    "Bloqueio": "#AC373E",
+    "Barra lateral": "#F7F8FC"
+  },
+  "typography": {
+    "font": "DM Sans",
+    "sizePx": [
+      13,
+      14,
+      16,
+      20,
+      32
+    ],
+    "weight": [
+      400,
+      700
+    ]
+  },
+  "spacePx": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "radiusPx": {
+    "button": 9,
+    "panel": 16,
+    "hero": 20
+  },
+  "breakpointsPx": [
+    430,
+    760,
+    970,
+    1190,
+    1550
+  ],
+  "css": {
+    "--aven-primary": "#5848D9",
+    "--aven-hover": "#4436B9",
+    "--aven-selected": "#F2F2F2",
+    "--aven-text": "#1C2036",
+    "--aven-muted": "#666D84",
+    "--aven-line": "#E4E4E4",
+    "--aven-background": "#FAFAFA",
+    "--aven-surface": "#FFFFFF",
+    "--aven-progress": "#995500",
+    "--aven-validation": "#5740BA",
+    "--aven-success": "#147554",
+    "--aven-blocked": "#AC373E",
+    "--aven-space-4": "0.25rem",
+    "--aven-space-8": "0.5rem",
+    "--aven-space-12": "0.75rem",
+    "--aven-space-16": "1rem",
+    "--aven-space-24": "1.5rem",
+    "--aven-space-32": "2rem",
+    "--aven-type-13": "0.8125rem",
+    "--aven-type-14": "0.875rem",
+    "--aven-type-16": "1rem",
+    "--aven-type-20": "1.25rem",
+    "--aven-type-32": "2rem",
+    "--aven-radius-button": "9px",
+    "--aven-radius-panel": "16px",
+    "--aven-radius-hero": "20px",
+    "--aven-font": "\"DM Sans\", sans-serif",
+    "--aven-secondary": "#505872",
+    "--aven-control": "#777777",
+    "--aven-focus": "#4436B9",
+    "--aven-progress-bg": "#FFFFFF",
+    "--aven-success-bg": "#FFFFFF",
+    "--aven-blocked-bg": "#FFFFFF",
+    "--aven-neutral-bg": "#F2F2F2",
+    "--aven-on-primary": "#FFFFFF",
+    "--aven-radius-pill": "999px",
+    "--aven-control-height": "44px",
+    "--aven-rail": "238px",
+    "--aven-outline": "3px",
+    "--aven-fast": "150ms",
+    "--aven-shadow": "0 2px 6px rgba(0,0,0,.05)",
+    "--aven-sidebar": "#F7F8FC",
+    "--aven-sidebar-current": "#EEECFF",
+    "--aven-validation-bg": "#FFFFFF"
+  },
+  "states": {
+    "todo": {
+      "label": "Por iniciar",
+      "icon": "Circle",
+      "color": "--aven-secondary",
+      "background": "--aven-neutral-bg"
+    },
+    "in_progress": {
+      "label": "Em progresso",
+      "icon": "CircleEllipsis",
+      "color": "--aven-progress",
+      "background": "--aven-progress-bg"
+    },
+    "in_validation": {
+      "label": "Em validação",
+      "icon": "Eye",
+      "color": "--aven-validation",
+      "background": "--aven-validation-bg"
+    },
+    "done": {
+      "label": "Concluído",
+      "icon": "CircleCheck",
+      "color": "--aven-success",
+      "background": "--aven-success-bg"
+    },
+    "blocked": {
+      "label": "Bloqueado",
+      "icon": "Lock",
+      "color": "--aven-blocked",
+      "background": "--aven-blocked-bg",
+      "overlay": true
+    }
+  }
+}
